@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Dell XPS 15",
+    "precio": 1299.99,
+    "caracteristicas": [
+      "Procesador Intel Core i7",
+      "16GB RAM",
+      "512GB SSD",
+      "Pantalla 15.6 pulgadas Full HD",
+      "Tarjeta gráfica NVIDIA GTX 1650"
+    ],
+    "puntuacion": 4,
+    "comentarios": [
+      {
+        "id": 30,
+        "usuario": "Carlos M.",
+        "fecha": "2026-01-15",
+        "texto": "Excelente laptop para trabajo y gaming ligero. La batería dura todo el día."
+      },
+      {
+        "id": 31,
+        "usuario": "Ana López",
+        "fecha": "2026-01-20",
+        "texto": "Muy buena calidad de construcción, aunque un poco pesada para llevar a todos lados."
+      },
+      {
+        "id": 32,
+        "usuario": "Roberto S.",
+        "fecha": "2026-01-25",
+        "texto": "Relación calidad-precio perfecta. La pantalla es hermosa y el rendimiento impecable."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Auriculares Sony WH-1000XM5",
+    "precio": 399.99,
+    "caracteristicas": [
+      "Cancelación de ruido activa",
+      "Bluetooth 5.2",
+      "Batería de 30 horas",
+      "Audio de alta resolución",
+      "Controles táctiles"
+    ],
+    "puntuacion": 3,
+    "comentarios": [
+      {
+        "id": 33,
+        "usuario": "María G.",
+        "fecha": "2026-01-10",
+        "texto": "Los mejores auriculares que he tenido. La cancelación de ruido es increíble."
+      },
+      {
+        "id": 34,
+        "usuario": "Pedro R.",
+        "fecha": "2026-01-18",
+        "texto": "Muy cómodos para usar durante horas. El sonido es cristalino."
+      },
+      {
+        "id": 35,
+        "usuario": "Laura T.",
+        "fecha": "2026-01-28",
+        "texto": "Precio elevado pero totalmente justificado. Perfectos para viajar."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Smartphone Samsung Galaxy S24",
+    "precio": 899.99,
+    "caracteristicas": [
+      "Pantalla AMOLED 6.2 pulgadas",
+      "Cámara triple 50MP",
+      "128GB almacenamiento",
+      "Batería 4000mAh",
+      "5G"
+    ],
+    "puntuacion": 2,
+    "comentarios": [
+      {
+        "id": 36,
+        "usuario": "Jorge P.",
+        "fecha": "2026-01-12",
+        "texto": "Cámara espectacular, las fotos nocturnas son impresionantes."
+      },
+      {
+        "id": 37,
+        "usuario": "Sofía V.",
+        "fecha": "2026-01-22",
+        "texto": "Rápido y fluido. La pantalla tiene colores vibrantes."
+      },
+      {
+        "id": 38,
+        "usuario": "Miguel A.",
+        "fecha": "2026-01-29",
+        "texto": "Buen teléfono en general, aunque la batería podría durar más."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Cafetera Nespresso Vertuo",
+    "precio": 179.99,
+    "caracteristicas": [
+      "Sistema de cápsulas",
+      "Preparación automática",
+      "Depósito de agua 1.7L",
+      "Tecnología Centrifusion",
+      "5 tamaños de taza"
+    ],
+    "puntuacion": 5,
+    "comentarios": [
+      {
+        "id": 39,
+        "usuario": "Elena F.",
+        "fecha": "2026-01-08",
+        "texto": "Hace un café delicioso y es muy fácil de usar. La recomiendo."
+      },
+      {
+        "id": 40,
+        "usuario": "Antonio B.",
+        "fecha": "2026-01-16",
+        "texto": "Buena máquina pero las cápsulas son un poco caras."
+      },
+      {
+        "id": 41,
+        "usuario": "Carmen D.",
+        "fecha": "2026-01-26",
+        "texto": "Perfecta para mi rutina matutina. El café sale con buena espuma."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Smartwatch Apple Watch Series 9",
+    "precio": 429.99,
+    "caracteristicas": [
+      "Pantalla Retina Always-On",
+      "Sensor de frecuencia cardíaca",
+      "GPS integrado",
+      "Resistente al agua 50m",
+      "Batería 18 horas"
+    ],
+    "puntuacion": 4,
+    "comentarios": [
+      {
+        "id": 42,
+        "usuario": "David L.",
+        "fecha": "2026-01-14",
+        "texto": "Excelente para hacer ejercicio y monitorear la salud. Muy preciso."
+      },
+      {
+        "id": 43,
+        "usuario": "Isabel M.",
+        "fecha": "2026-01-21",
+        "texto": "Me encanta el diseño y las funciones. La integración con iPhone es perfecta."
+      },
+      {
+        "id": 44,
+        "usuario": "Francisco N.",
+        "fecha": "2026-01-30",
+        "texto": "Buena compra, aunque me gustaría que la batería durara más días."
+      }
+    ]
+  }
+]
