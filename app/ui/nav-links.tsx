@@ -27,6 +27,10 @@ const links = [
   {
     name: 'Products',
     to: '/products'
+  },
+  {
+    name: 'Images',
+    to: '/images'
   }
 ]
 
