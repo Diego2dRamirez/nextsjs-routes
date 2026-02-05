@@ -1,6 +1,15 @@
 import { Params } from "@/app/lib/definitions";
 import { getProduct } from "@/app/lib/products";
+import { Metadata } from "next";
 import Link from "next/link";
+
+
+export const generateMetadata = async ({ params }: Params): Promise<Metadata> => {
+  const { id } = await params;
+  return {
+    title: `Product ${id}`
+  }
+}
 
 export default async function ProductDetail({ params }: Params) {
   const { id } = await params;
