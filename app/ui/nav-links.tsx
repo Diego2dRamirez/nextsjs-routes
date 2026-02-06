@@ -31,6 +31,10 @@ const links = [
   {
     name: 'Images',
     to: '/images'
+  },
+  {
+    name: 'Parallels',
+    to: '/parallels'
   }
 ]
 
