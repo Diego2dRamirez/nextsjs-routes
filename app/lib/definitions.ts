@@ -22,7 +22,21 @@ export interface Comments {
   texto: string
 }
 
+export interface User {
+  id: number
+  name: string
+  username: string
+  email: string
+  phone: string
+  website: string
+}
+
+
 // Components types
 export interface ProductProps {
   product: Product
+}
+
+export interface UserProps {
+  user: User
 }

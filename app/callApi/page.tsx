@@ -1,5 +1,13 @@
+import Pagination from "../ui/callApi/Pagination";
+
 export default function CallApiPage() {
+  // const users = await getUsers();
+
   return (
-    <h1>Call Api</h1>
+    <section className="w-full">
+      <h1>Call Api</h1>
+      <Pagination />
+
+    </section>
   )
 }
